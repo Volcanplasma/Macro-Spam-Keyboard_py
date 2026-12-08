@@ -20,10 +20,9 @@ Macro Studio: a Python/Tkinter keyboard macro tool. Spam any key at a custom CPS
 
 ### Installation
 
-1. Download `macro_studio.exe` from this repository.
-2. **Create a new folder** (for example `Macro Studio` on your Desktop) and **put the `.exe` inside it before launching it.**
-   The app saves its settings in a `macro_config.json` file next to the `.exe`, so a dedicated folder keeps everything in one place.
-3. Double-click `macro_studio.exe` to launch it.
+1. Download `macro-setup.exe` from this repository.
+2. Run `macro-setup.exe` and follow the installation wizard.
+3. Launch **Macro Studio** from your Start menu or desktop shortcut.
 
 > Windows SmartScreen or your antivirus may show a warning because the app is not code-signed and listens to the keyboard. If you want to check what it does, the full source code is available (see below).
 
@@ -68,10 +67,9 @@ Use this tool responsibly. Many online games forbid macros and may ban accounts 
 
 ### Installation
 
-1. Télécharge `macro_studio.exe` depuis ce dépôt.
-2. **Crée un nouveau dossier** (par exemple `Macro Studio` sur ton Bureau) et **mets le `.exe` dedans avant de le lancer.**
-   L'application enregistre ses réglages dans un fichier `macro_config.json` à côté du `.exe` : un dossier dédié garde tout au même endroit.
-3. Double-clique sur `macro_studio.exe` pour le lancer.
+1. Télécharge `macro-setup.exe` depuis ce dépôt.
+2. Lance `macro-setup.exe` et suis l'assistant d'installation.
+3. Démarre **Macro Studio** depuis le menu Démarrer ou le raccourci créé.
 
 > Windows SmartScreen ou ton antivirus peut afficher un avertissement, car l'application n'est pas signée et surveille le clavier. Si tu veux vérifier ce qu'elle fait, le code source complet est disponible (voir ci-dessous).
 
