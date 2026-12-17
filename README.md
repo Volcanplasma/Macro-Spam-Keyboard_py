@@ -20,7 +20,7 @@ Macro Studio: a Python/Tkinter keyboard macro tool. Spam any key at a custom CPS
 
 ### Installation
 
-1. Download `macro-setup.exe` from this repository.
+1. Download `macro-setup.exe` from the [latest release](https://github.com/Volcanplasma/Macro-Spam-Keyboard_py/releases/latest).
 2. Run `macro-setup.exe` and follow the installation wizard.
 3. Launch **Macro Studio** from your Start menu or desktop shortcut.
 
@@ -35,16 +35,16 @@ Macro Studio: a Python/Tkinter keyboard macro tool. Spam any key at a custom CPS
 
 ### Source code
 
-Want to read, modify or build it yourself? **The source code is in `source.rar`.**
+Want to read, modify or build it yourself? **The source code is in `macro-source.zip`.**
 
 To run it from the source, install Python 3, then:
 
 ```
-pip install pynput pillow
-python macro_studio.py
+pip install pynput pillow opencv-python numpy mss
+python main.py
 ```
 
-Keep the images (`2691193.jpg`, `logo_app_transparent.png`, `logo_app_windows.ico`) in the same folder as `macro_studio.py`.
+Keep the images (`2691193.jpg`, `logo_app_transparent.png`, `logo_app_windows.ico`) in the same folder as `main.py`. `opencv-python`, `numpy` and `mss` are only needed for the BF Glitch tab.
 
 ### Disclaimer
 
@@ -67,7 +67,7 @@ Use this tool responsibly. Many online games forbid macros and may ban accounts 
 
 ### Installation
 
-1. Télécharge `macro-setup.exe` depuis ce dépôt.
+1. Télécharge `macro-setup.exe` depuis la [dernière release](https://github.com/Volcanplasma/Macro-Spam-Keyboard_py/releases/latest).
 2. Lance `macro-setup.exe` et suis l'assistant d'installation.
 3. Démarre **Macro Studio** depuis le menu Démarrer ou le raccourci créé.
 
@@ -82,16 +82,16 @@ Use this tool responsibly. Many online games forbid macros and may ban accounts 
 
 ### Code source
 
-Tu veux lire, modifier ou compiler le projet toi-même ? **Le code source se trouve dans `source.rar`.**
+Tu veux lire, modifier ou compiler le projet toi-même ? **Le code source se trouve dans `macro-source.zip`.**
 
 Pour le lancer depuis les sources, installe Python 3, puis :
 
 ```
-pip install pynput pillow
-python macro_studio.py
+pip install pynput pillow opencv-python numpy mss
+python main.py
 ```
 
-Garde les images (`2691193.jpg`, `logo_app_transparent.png`, `logo_app_windows.ico`) dans le même dossier que `macro_studio.py`.
+Garde les images (`2691193.jpg`, `logo_app_transparent.png`, `logo_app_windows.ico`) dans le même dossier que `main.py`. `opencv-python`, `numpy` et `mss` ne servent qu'à l'onglet BF Glitch.
 
 ### Avertissement
 
